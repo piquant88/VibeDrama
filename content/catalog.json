@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T18:44:38.202Z",
+  "updatedAt": "2026-11-28T17:25:22.986Z",
   "series": [
     {
       "id": "contract-bride",
@@ -8256,6 +8256,69 @@
               "caption": "Her brother came to collect.",
               "narration": "The lead gunman lowers his mask — it's Elena's own brother. \"Congratulations on the wedding, sister,\" he sneers, raising his gun. \"Now I get to kill the groom.\"",
               "durationSec": 12
+            }
+          ]
+        },
+        {
+          "id": "the-mechanic-who-married-a-mafia-queen-ep3",
+          "index": 3,
+          "title": "The Vow That Came With a Loaded Gun",
+          "scenes": [
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep3/scene1.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep3/scene1.mp3",
+              "caption": "Sign it. Then it's too late to run.",
+              "narration": "The ink is barely dry when she slides the gun across the table. Marco stares at the vow he just signed, his hands still smelling of motor oil.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep3/scene2.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep3/scene2.mp3",
+              "caption": "This marriage is your new bulletproof vest.",
+              "narration": "Isabella's voice is velvet wrapped around steel. This vow isn't love, she warns — it's the only thing keeping him alive.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep3/scene3.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep3/scene3.mp3",
+              "caption": "They came faster than she planned.",
+              "narration": "Outside, headlights cut through the garage windows. Men in black suits step from a convoy of cars. Her enemies have already found them.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep3/scene4.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep3/scene4.mp3",
+              "caption": "Stay down. I know this garage better than they do.",
+              "narration": "Marco grabs Isabella's wrist, pulling her behind a steel toolbox. For the first time, the mafia queen looks almost afraid.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep3/scene5.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep3/scene5.mp3",
+              "caption": "That voice... it can't be him.",
+              "narration": "A knock on glass. A familiar voice calls her name — the one man she swore was dead. Isabella's face drains white.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep3/scene6.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep3/scene6.mp3",
+              "caption": "My first husband. I killed him myself.",
+              "narration": "Marco demands the truth. Isabella whispers the name — Dante — the husband she buried, who now stands at the door, alive.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep3/scene7.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep3/scene7.mp3",
+              "caption": "Hello, wife. Miss me?",
+              "narration": "The garage door groans upward. A tall man in a white suit steps into the light, smiling, a scar across his throat. Dante has come to collect what's his.",
+              "durationSec": 13
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep3/scene8.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep3/scene8.mp3",
+              "caption": "You married her? Then you die with her.",
+              "narration": "Dante raises his hand — and so do his men, guns leveled. He points at the signed vow in Marco's fist and laughs: that paper just made Marco his next target.",
+              "durationSec": 13
             }
           ]
         }
