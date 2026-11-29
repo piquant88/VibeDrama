@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T17:25:22.986Z",
+  "updatedAt": "2026-11-29T17:29:18.777Z",
   "series": [
     {
       "id": "contract-bride",
@@ -8319,6 +8319,69 @@
               "caption": "You married her? Then you die with her.",
               "narration": "Dante raises his hand — and so do his men, guns leveled. He points at the signed vow in Marco's fist and laughs: that paper just made Marco his next target.",
               "durationSec": 13
+            }
+          ]
+        },
+        {
+          "id": "the-mechanic-who-married-a-mafia-queen-ep4",
+          "index": 4,
+          "title": "Dinner With the Family That Buries Rivals",
+          "scenes": [
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep4/scene1.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep4/scene1.mp3",
+              "caption": "Welcome to the family, husband.",
+              "narration": "Danny grips the steering wheel, his knuckles white, as the black Mercedes glides through iron gates toward the Moreno estate. Beside him, Vittoria smooths her crimson gown, calm as a loaded gun.",
+              "durationSec": 14
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep4/scene2.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep4/scene2.mp3",
+              "caption": "Every chair here belongs to a killer.",
+              "narration": "The dining hall is gold and candlelight, but every smile hides a blade. At the head sits Don Alfonso Moreno, Vittoria's father, who buried his last rival in the garden they just walked past.",
+              "durationSec": 15
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep4/scene3.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep4/scene3.mp3",
+              "caption": "Prove you deserve my blood.",
+              "narration": "\"So this is the man who swept my daughter off her feet,\" Alfonso says, swirling his wine. His eyes dissect Danny like an autopsy.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep4/scene4.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep4/scene4.mp3",
+              "caption": "One wrong word and we're both dead.",
+              "narration": "Vittoria's hand finds Danny's thigh beneath the table, a silent command: lie convincingly or die. \"We met,\" Danny stammers, \"when fate broke down on the highway.\"",
+              "durationSec": 11
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep4/scene5.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep4/scene5.mp3",
+              "caption": "The family smells a fraud.",
+              "narration": "Then a cousin named Marco slams his fist down. \"A grease-stained mechanic? You insult us, Vittoria!\" Chairs scrape. Hands drift toward hidden holsters.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep4/scene6.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep4/scene6.mp3",
+              "caption": "I branded myself for her.",
+              "narration": "Danny rises slowly, heart pounding. \"You want proof I love her?\" He rolls up his sleeve, revealing a fresh tattoo of the Moreno crest, still raw and red.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep4/scene7.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep4/scene7.mp3",
+              "caption": "Someone at this table sold us out.",
+              "narration": "Silence. Then Don Alfonso laughs, a sound colder than the grave, and raises his glass. \"To my new son.\" But Vittoria's face drains white as her phone buzzes with a single word: BETRAYED.",
+              "durationSec": 14
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep4/scene8.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep4/scene8.mp3",
+              "caption": "The dead sister has come home.",
+              "narration": "The dining hall doors burst open. Armed men flood in, rifles raised, and at their center stands a woman Danny has never seen, pointing a pistol straight at Vittoria. \"Hello, sister,\" she purrs. \"Miss me?\"",
+              "durationSec": 15
             }
           ]
         }
