@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T17:29:18.777Z",
+  "updatedAt": "2026-11-30T22:05:24.058Z",
   "series": [
     {
       "id": "contract-bride",
@@ -8382,6 +8382,69 @@
               "caption": "The dead sister has come home.",
               "narration": "The dining hall doors burst open. Armed men flood in, rifles raised, and at their center stands a woman Danny has never seen, pointing a pistol straight at Vittoria. \"Hello, sister,\" she purrs. \"Miss me?\"",
               "durationSec": 15
+            }
+          ]
+        },
+        {
+          "id": "the-mechanic-who-married-a-mafia-queen-ep5",
+          "index": 5,
+          "title": "The Name Tattooed Over His Heart",
+          "scenes": [
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep5/scene1.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep5/scene1.mp3",
+              "caption": "She found the one secret he never told her.",
+              "narration": "The morning after the dinner, Mateo wakes to find Vicenza studying the old scar on his chest. Her fingers trace it like a confession she hasn't earned the right to hear.",
+              "durationSec": 13
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep5/scene2.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep5/scene2.mp3",
+              "caption": "The scar that connects their pasts.",
+              "narration": "\"Who gave you this?\" she whispers. Mateo's jaw tightens — the wound came from her family, years before they ever met.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep5/scene3.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep5/scene3.mp3",
+              "caption": "The enforcer knows exactly who Mateo is.",
+              "narration": "To protect her, Mateo lies. But Vicenza's loyal enforcer, Rocco, bursts in — he recognizes that scar, and he remembers the night he carved it.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep5/scene4.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep5/scene4.mp3",
+              "caption": "He came for revenge, not love.",
+              "narration": "\"That's the thief's brother,\" Rocco snarls. Suddenly Mateo's cover story crumbles — he didn't wander into Vicenza's life by chance.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep5/scene5.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep5/scene5.mp3",
+              "caption": "The vow was built on a lie.",
+              "narration": "Vicenza turns to Mateo, her voice shattering. \"Did you marry me to destroy my family?\" His silence is a knife to her heart.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep5/scene6.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep5/scene6.mp3",
+              "caption": "Her name, carved over his heart.",
+              "narration": "But then Mateo pulls back the silk and reveals a fresh tattoo over his heart — her name, Vicenza, inked the night of their vow. \"I came to kill. I stayed to love you.\"",
+              "durationSec": 15
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep5/scene7.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep5/scene7.mp3",
+              "caption": "She'll take the bullet meant for him.",
+              "narration": "Rocco raises his pistol, duty overriding mercy. \"The Don ordered his death the moment he was identified.\" Vicenza steps in front of Mateo, arms spread.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep5/scene8.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep5/scene8.mp3",
+              "caption": "The Don arrives with his own verdict.",
+              "narration": "A gunshot cracks through the mansion. Smoke curls from a doorway as a new figure lowers a smoking barrel — Vicenza's father, the Don himself. \"Nobody kills my daughter's husband... but me.\"",
+              "durationSec": 14
             }
           ]
         }
