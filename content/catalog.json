@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T22:05:24.058Z",
+  "updatedAt": "2026-12-02T06:38:01.467Z",
   "series": [
     {
       "id": "contract-bride",
@@ -8445,6 +8445,69 @@
               "caption": "The Don arrives with his own verdict.",
               "narration": "A gunshot cracks through the mansion. Smoke curls from a doorway as a new figure lowers a smoking barrel — Vicenza's father, the Don himself. \"Nobody kills my daughter's husband... but me.\"",
               "durationSec": 14
+            }
+          ]
+        },
+        {
+          "id": "the-mechanic-who-married-a-mafia-queen-ep6",
+          "index": 6,
+          "title": "He Finds Her Divorce Papers—Already Signed",
+          "scenes": [
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep6/scene1.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep6/scene1.mp3",
+              "caption": "He found something she never meant to show him.",
+              "narration": "Dawn bleeds through the garage as Marco kneels beside her car, searching for a dropped wrench. Instead, his fingers close around a folded envelope hidden beneath the seat.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep6/scene2.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep6/scene2.mp3",
+              "caption": "Divorce papers. Already signed by her.",
+              "narration": "He unfolds the paper and his blood runs cold. Divorce papers—dated, notarized, already signed in her elegant hand.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep6/scene3.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep6/scene3.mp3",
+              "caption": "She was already planning to leave him.",
+              "narration": "Her heels echo behind him. Isabella stands in the doorway, crimson dress, eyes like loaded chambers, watching him discover her secret.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep6/scene4.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep6/scene4.mp3",
+              "caption": "'You married me just to throw me away.'",
+              "narration": "'You signed these the day you married me,' he says, voice shaking. She doesn't deny it—she only steps closer, deadly calm.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep6/scene5.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep6/scene5.mp3",
+              "caption": "The papers were meant to save his life.",
+              "narration": "'They were insurance,' she whispers, 'to keep you alive when my family came for blood.' His heart pounds against the name tattooed over it—hers.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep6/scene6.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep6/scene6.mp3",
+              "caption": "The family just discovered their secret.",
+              "narration": "A phone buzzes on the workbench. Isabella's face drains of color as she reads the message: her brother knows about the marriage.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep6/scene7.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep6/scene7.mp3",
+              "caption": "Her brother's men are already here.",
+              "narration": "'If he sees these signed, he'll think I failed,' she breathes. 'And he'll bury us both before noon.' Headlights flood the garage.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep6/scene8.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep6/scene8.mp3",
+              "caption": "Nowhere left to run.",
+              "narration": "Three black cars screech to a stop. Marco grabs her hand, the divorce papers still clutched between them—and a gun cocks in the shadows behind them.",
+              "durationSec": 11
             }
           ]
         }
