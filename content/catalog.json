@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T06:38:01.467Z",
+  "updatedAt": "2026-12-03T11:02:29.959Z",
   "series": [
     {
       "id": "contract-bride",
@@ -8508,6 +8508,69 @@
               "caption": "Nowhere left to run.",
               "narration": "Three black cars screech to a stop. Marco grabs her hand, the divorce papers still clutched between them—and a gun cocks in the shadows behind them.",
               "durationSec": 11
+            }
+          ]
+        },
+        {
+          "id": "the-mechanic-who-married-a-mafia-queen-ep7",
+          "index": 7,
+          "title": "The Brother Who Sold Her to the Enemy",
+          "scenes": [
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep7/scene1.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep7/scene1.mp3",
+              "caption": "Your wife is for sale.",
+              "narration": "The signed divorce papers still burn in Marco's hands when his phone buzzes. A single text from an unknown number: 'Your wife is for sale.'",
+              "durationSec": 11
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep7/scene2.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep7/scene2.mp3",
+              "caption": "Her own brother betrayed her.",
+              "narration": "Elena Rossi, the mafia queen who forced him into marriage, doesn't know her own brother has betrayed her. But Marco does now.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep7/scene3.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep7/scene3.mp3",
+              "caption": "Deliver Elena by dawn.",
+              "narration": "In a shadowed warehouse, her brother Dario counts stacks of cash from the enemy Vittorio. 'Deliver Elena by dawn,' he smirks, 'and the Rossi empire is mine.'",
+              "durationSec": 12
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep7/scene4.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep7/scene4.mp3",
+              "caption": "If I lose her, I lose everything.",
+              "narration": "Marco races to warn her, tires screaming through rain-slicked streets. 'If I lose her now, I lose everything I swore to protect.'",
+              "durationSec": 10
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep7/scene5.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep7/scene5.mp3",
+              "caption": "Dario... why?",
+              "narration": "He bursts into the mansion—too late. Elena stands frozen, a gun pressed to her spine by her own blood. 'Dario... why?'",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep7/scene6.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep7/scene6.mp3",
+              "caption": "Take me instead.",
+              "narration": "Marco steps forward, fists clenched. 'Take me instead.' Dario laughs. 'You? You're just the mechanic she bought.'",
+              "durationSec": 8
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep7/scene7.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep7/scene7.mp3",
+              "caption": "He's my husband.",
+              "narration": "Then Elena's eyes flash cold. She reveals the loaded gun hidden in her blazer—the one from their vow. 'He's not just the mechanic,' she whispers. 'He's my husband.'",
+              "durationSec": 12
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep7/scene8.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep7/scene8.mp3",
+              "caption": "The buyer wants you both dead.",
+              "narration": "But before she can fire, headlights flood the room. Vittorio's men surround them. Dario grins: 'The buyer's here—and he wants you both dead.'",
+              "durationSec": 10
             }
           ]
         }
