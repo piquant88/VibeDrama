@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T11:02:29.959Z",
+  "updatedAt": "2026-12-04T17:47:05.726Z",
   "series": [
     {
       "id": "contract-bride",
@@ -8571,6 +8571,69 @@
               "caption": "The buyer wants you both dead.",
               "narration": "But before she can fire, headlights flood the room. Vittorio's men surround them. Dario grins: 'The buyer's here—and he wants you both dead.'",
               "durationSec": 10
+            }
+          ]
+        },
+        {
+          "id": "the-mechanic-who-married-a-mafia-queen-ep8",
+          "index": 8,
+          "title": "A Wedding Dress Soaked in Blood",
+          "scenes": [
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep8/scene1.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep8/scene1.mp3",
+              "caption": "The wedding was a trap.",
+              "narration": "The chapel doors burst open. Elena stands frozen in white lace, her bouquet trembling as gunfire echoes through the cathedral.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep8/scene2.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep8/scene2.mp3",
+              "caption": "A mechanic turned her bodyguard.",
+              "narration": "Marco, grease still under his nails even in his wedding suit, shields her with his body as bullets splinter the pews.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep8/scene3.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep8/scene3.mp3",
+              "caption": "The traitor shows his face.",
+              "narration": "Her brother, Dante, steps from the smoke—the man who sold her to the enemy—now smiling at his own betrayal.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep8/scene4.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep8/scene4.mp3",
+              "caption": "Was any of it real?",
+              "narration": "'You signed the divorce papers already,' Dante sneers. 'Why die for a marriage that was never real?'",
+              "durationSec": 8
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep8/scene5.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep8/scene5.mp3",
+              "caption": "Blood on white lace.",
+              "narration": "A bullet grazes Elena's shoulder. Crimson blooms across the white silk, staining the dress like a wound across her heart.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep8/scene6.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep8/scene6.mp3",
+              "caption": "The vow becomes a weapon.",
+              "narration": "Marco raises the loaded gun from their vow—the weapon she gave him the night they married. His hands do not shake.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep8/scene7.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep8/scene7.mp3",
+              "caption": "He keeps his promise.",
+              "narration": "'I signed a vow that could get us both killed,' Marco growls. 'Tonight I keep it.' He fires.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep8/scene8.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep8/scene8.mp3",
+              "caption": "The real enemy was watching all along.",
+              "narration": "Then Elena whispers the truth that shatters him: 'Marco—the real enemy isn't Dante.' Her eyes lift to the balcony above.",
+              "durationSec": 9
             }
           ]
         }
