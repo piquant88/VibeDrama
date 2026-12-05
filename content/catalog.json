@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T17:47:05.726Z",
+  "updatedAt": "2026-12-05T17:49:46.198Z",
   "series": [
     {
       "id": "contract-bride",
@@ -8634,6 +8634,69 @@
               "caption": "The real enemy was watching all along.",
               "narration": "Then Elena whispers the truth that shatters him: 'Marco—the real enemy isn't Dante.' Her eyes lift to the balcony above.",
               "durationSec": 9
+            }
+          ]
+        },
+        {
+          "id": "the-mechanic-who-married-a-mafia-queen-ep9",
+          "index": 9,
+          "title": "The Mechanic Was Never Who He Said",
+          "scenes": [
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep9/scene1.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep9/scene1.mp3",
+              "caption": "His hands moved like a killer's, not a mechanic's.",
+              "narration": "The blood from their wedding still stains her gown, but it's his hands she can't stop staring at. They move too precisely for a man who only fixes cars.",
+              "durationSec": 13
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep9/scene2.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep9/scene2.mp3",
+              "caption": "'Who taught you to do that, Daniel?'",
+              "narration": "She demands the truth. He reloads without looking, every motion trained, lethal, inhuman.",
+              "durationSec": 6
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep9/scene3.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep9/scene3.mp3",
+              "caption": "A federal badge hidden all along.",
+              "narration": "From his wallet falls a photograph—young Daniel in a uniform she knows too well. The insignia of the agency that hunts her family.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep9/scene4.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep9/scene4.mp3",
+              "caption": "'I came to end you. I ended up needing you.'",
+              "narration": "He confesses: he was sent to destroy her empire from inside. But he never expected to fall in love with the woman he was ordered to bury.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep9/scene5.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep9/scene5.mp3",
+              "caption": "They think she's already dead.",
+              "narration": "A phone buzzes in his pocket. The caller ID reads 'HANDLER.' The agency wants their monthly proof of her death.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep9/scene6.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep9/scene6.mp3",
+              "caption": "Love or vengeance. She can't have both.",
+              "narration": "She aims her own gun at the man who married her under a lie. One shot ends the deception—or the only love she's ever trusted.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep9/scene7.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep9/scene7.mp3",
+              "caption": "The hunters have arrived.",
+              "narration": "Headlights flood the warehouse. Black SUVs surround them—not her enemies, but his. The agency has come to collect them both.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep9/scene8.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep9/scene8.mp3",
+              "caption": "The real target was him all along.",
+              "narration": "He pulls her close and whispers the words that change everything: 'They don't want you alive. They want me dead for protecting you.'",
+              "durationSec": 10
             }
           ]
         }
