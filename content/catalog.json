@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T17:49:46.198Z",
+  "updatedAt": "2026-12-06T17:42:59.783Z",
   "series": [
     {
       "id": "contract-bride",
@@ -8696,6 +8696,69 @@
               "audio": "the-mechanic-who-married-a-mafia-queen/ep9/scene8.mp3",
               "caption": "The real target was him all along.",
               "narration": "He pulls her close and whispers the words that change everything: 'They don't want you alive. They want me dead for protecting you.'",
+              "durationSec": 10
+            }
+          ]
+        },
+        {
+          "id": "the-mechanic-who-married-a-mafia-queen-ep10",
+          "index": 10,
+          "title": "She Pulls the Trigger to Save Him",
+          "scenes": [
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep10/scene1.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep10/scene1.mp3",
+              "caption": "They came for her husband.",
+              "narration": "The warehouse reeks of gunpowder and betrayal. Nico kneels on the cold concrete, a pistol pressed to his skull — and the man holding it wears Elena's own family crest.",
+              "durationSec": 13
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep10/scene2.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep10/scene2.mp3",
+              "caption": "The mechanic lied. But she still loves him.",
+              "narration": "Elena stands frozen in the doorway, her blood-red gown trembling in the draft. The lie he confessed still burns in her ears — yet her heart screams to save him.",
+              "durationSec": 13
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep10/scene3.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep10/scene3.mp3",
+              "caption": "'He's the man who destroyed us.'",
+              "narration": "\"He was never a mechanic,\" the enforcer sneers. \"He's the agent who buried your father. Say goodbye, Queen.\"",
+              "durationSec": 8
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep10/scene4.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep10/scene4.mp3",
+              "caption": "'I married you for real.'",
+              "narration": "Nico lifts his eyes to her, unflinching. \"Whatever I was — I married you for real. Run, Elena.\"",
+              "durationSec": 8
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep10/scene5.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep10/scene5.mp3",
+              "caption": "The vow came with a gun.",
+              "narration": "Her hand slides beneath the crimson silk and finds the cold weight he once gave her. The vow was loaded for a reason.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep10/scene6.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep10/scene6.mp3",
+              "caption": "She pulls the trigger.",
+              "narration": "One breath. One heartbeat. The gun kicks in her grip, and the man who threatened her husband crumples before the echo fades.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep10/scene7.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep10/scene7.mp3",
+              "caption": "Her brother never left.",
+              "narration": "Nico lunges to catch her as she lowers the smoking gun. But across the warehouse, a slow clap begins — her traitor brother steps from the dark, a detonator glowing in his palm.",
+              "durationSec": 14
+            },
+            {
+              "image": "the-mechanic-who-married-a-mafia-queen/ep10/scene8.jpg",
+              "audio": "the-mechanic-who-married-a-mafia-queen/ep10/scene8.mp3",
+              "caption": "'Now watch him burn.'",
+              "narration": "\"You saved him,\" her brother laughs, thumb on the trigger. \"Now watch him burn.\" The warehouse lights flicker — and everything goes white.",
               "durationSec": 10
             }
           ]
