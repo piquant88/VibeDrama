@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T17:42:59.783Z",
+  "updatedAt": "2026-12-07T22:35:58.446Z",
   "series": [
     {
       "id": "contract-bride",
@@ -8760,6 +8760,92 @@
               "caption": "'Now watch him burn.'",
               "narration": "\"You saved him,\" her brother laughs, thumb on the trigger. \"Now watch him burn.\" The warehouse lights flicker — and everything goes white.",
               "durationSec": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-bodyguard-who-shared-her-blood",
+      "title": "The Bodyguard Who Shared Her Blood",
+      "tagline": "She hired him to guard her life—never knowing he was the twin brother she was told died at birth.",
+      "genre": "Thriller",
+      "cover": "the-bodyguard-who-shared-her-blood/cover.jpg",
+      "freeEpisodeCount": 3,
+      "coinsPerEpisode": 25,
+      "plannedEpisodeTitles": [
+        "The Stranger Who Took a Bullet For Her",
+        "The Scar That Matched Her Own",
+        "A Birth Certificate That Shouldn't Exist",
+        "He Guards the Girl He Was Raised to Hate",
+        "The Night Her Father's Safe Opened",
+        "Two Heartbeats, One Stolen Inheritance",
+        "The Betrayal Behind the Bulletproof Glass",
+        "She Learns Who Really Paid Him",
+        "Blood Test Results at the Altar",
+        "The Twin Who Chose Her Over the Fortune"
+      ],
+      "episodes": [
+        {
+          "id": "the-bodyguard-who-shared-her-blood-ep1",
+          "index": 1,
+          "title": "The Stranger Who Took a Bullet For Her",
+          "scenes": [
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep1/scene1.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep1/scene1.mp3",
+              "caption": "She has everything—except safety.",
+              "narration": "Elena Vance owns half the city, yet tonight she fears the shadow following her limousine. She doesn't know her life is about to collide with a stranger who carries her own blood.",
+              "durationSec": 14
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep1/scene2.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep1/scene2.mp3",
+              "caption": "The bodyguard with a familiar face.",
+              "narration": "Marcus Kane arrives for the interview—ex-military, scarred, silent. The moment Elena sees his face, a strange chill runs down her spine, as if she's met him before.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep1/scene3.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep1/scene3.mp3",
+              "caption": "A promise sealed in silence.",
+              "narration": "\"You'll protect me no matter what?\" she demands. \"With my life,\" he answers—not knowing how literally fate will test that vow.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep1/scene4.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep1/scene4.mp3",
+              "caption": "Danger hides behind every smile.",
+              "narration": "On the streets, a charity gala becomes a trap. Cameras flash, champagne flows—and a gunman lurks among the smiling faces.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep1/scene5.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep1/scene5.mp3",
+              "caption": "One heartbeat between life and death.",
+              "narration": "A glint of steel. Marcus sees it a heartbeat before anyone else. \"Elena—down!\" he roars, hurling himself across her body.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep1/scene6.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep1/scene6.mp3",
+              "caption": "He took the bullet meant for her.",
+              "narration": "The bullet tears through him. Marcus collapses, blood blooming across his chest, as Elena screams his name into the chaos.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep1/scene7.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep1/scene7.mp3",
+              "caption": "The blood test reveals the impossible.",
+              "narration": "At the hospital, he's dying—only a rare blood match can save him. The doctor tests Elena, and his face goes white with impossible truth.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep1/scene8.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep1/scene8.mp3",
+              "caption": "The brother she thought was dead.",
+              "narration": "\"Miss Vance,\" the doctor whispers, \"this man... is your identical twin.\" Elena's world shatters—the brother she was told died at birth just took a bullet for her.",
+              "durationSec": 12
             }
           ]
         }
