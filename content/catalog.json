@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T22:35:58.446Z",
+  "updatedAt": "2026-12-08T21:12:25.500Z",
   "series": [
     {
       "id": "contract-bride",
@@ -8846,6 +8846,69 @@
               "caption": "The brother she thought was dead.",
               "narration": "\"Miss Vance,\" the doctor whispers, \"this man... is your identical twin.\" Elena's world shatters—the brother she was told died at birth just took a bullet for her.",
               "durationSec": 12
+            }
+          ]
+        },
+        {
+          "id": "the-bodyguard-who-shared-her-blood-ep2",
+          "index": 2,
+          "title": "The Scar That Matched Her Own",
+          "scenes": [
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep2/scene1.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep2/scene1.mp3",
+              "caption": "He took the bullet meant for me.",
+              "narration": "The hospital lights flicker as Elena watches over the man who shielded her from a bullet. He is a stranger, yet something about him anchors her soul.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep2/scene2.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep2/scene2.mp3",
+              "caption": "That scar... it's the same as mine.",
+              "narration": "As the nurse changes his bandages, Elena freezes. A crescent-shaped scar curves across his shoulder—identical to the one she has hidden all her life.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep2/scene3.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep2/scene3.mp3",
+              "caption": "Two scars. One impossible truth.",
+              "narration": "Her trembling fingers trace her own collarbone, where the same mark has lived since birth. Coincidence, she tells herself. But her heart screams otherwise.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep2/scene4.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep2/scene4.mp3",
+              "caption": "Why do we share the same mark?",
+              "narration": "Marcus stirs awake, his dark eyes locking onto hers. 'You're safe,' he whispers. But Elena can only stare at the mirror of her own flesh.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep2/scene5.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep2/scene5.mp3",
+              "caption": "Father, tell me the truth.",
+              "narration": "That night, Elena storms into her father's study, demanding answers. 'Did I have a brother?' The old man's face drains of color.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep2/scene6.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep2/scene6.mp3",
+              "caption": "He lied to me my whole life.",
+              "narration": "'He died at birth,' her father stammers, but his shaking hands betray him. From a locked drawer slips an old photograph—two newborns, side by side.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep2/scene7.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep2/scene7.mp3",
+              "caption": "I've been looking for you forever.",
+              "narration": "Back at the hospital, Marcus clutches a worn locket—inside, the same twin infants. His whole life, he searched for the sister he was told vanished.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep2/scene8.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep2/scene8.mp3",
+              "caption": "Someone doesn't want us reunited.",
+              "narration": "As Elena races to tell him everything, her phone rings. A cold voice speaks: 'Stay away from the bodyguard—or the next bullet finds your heart.' The line goes dead.",
+              "durationSec": 13
             }
           ]
         }
