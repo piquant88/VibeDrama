@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T21:12:25.500Z",
+  "updatedAt": "2026-12-09T23:56:47.570Z",
   "series": [
     {
       "id": "contract-bride",
@@ -8909,6 +8909,69 @@
               "caption": "Someone doesn't want us reunited.",
               "narration": "As Elena races to tell him everything, her phone rings. A cold voice speaks: 'Stay away from the bodyguard—or the next bullet finds your heart.' The line goes dead.",
               "durationSec": 13
+            }
+          ]
+        },
+        {
+          "id": "the-bodyguard-who-shared-her-blood-ep3",
+          "index": 3,
+          "title": "A Birth Certificate That Shouldn't Exist",
+          "scenes": [
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep3/scene1.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep3/scene1.mp3",
+              "caption": "Why are there two footprints?",
+              "narration": "The hospital archive is cold, but Elena's hands are colder as she pulls a yellowed file from the drawer. Her name is printed at the top, dated thirty years ago. But there are two footprints on the page.",
+              "durationSec": 16
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep3/scene2.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep3/scene2.mp3",
+              "caption": "He already knew.",
+              "narration": "Marcus stands in the doorway, his broad shoulders filling the light. He sees the paper and his jaw tightens—he already knows what she's found.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep3/scene3.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep3/scene3.mp3",
+              "caption": "'They told me the baby died.'",
+              "narration": "'Twins,' she whispers, reading the second name scratched out in faded ink. 'They told my mother the other baby died.' Her voice breaks on the word.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep3/scene4.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep3/scene4.mp3",
+              "caption": "'He was sold.'",
+              "narration": "Marcus crosses the room and rolls up his sleeve, revealing the crescent scar that mirrors her own. 'The baby didn't die, Elena,' he says. 'He was sold.'",
+              "durationSec": 12
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep3/scene5.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep3/scene5.mp3",
+              "caption": "Someone was listening.",
+              "narration": "The fluorescent lights flicker as footsteps echo down the corridor. Someone has been listening. Someone who buried this secret long ago.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep3/scene6.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep3/scene6.mp3",
+              "caption": "'The same man who hired me.'",
+              "narration": "'The man who signed this certificate still works here,' Marcus murmurs, gripping her arm. 'And he's the same man who hired me to protect you.'",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep3/scene7.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep3/scene7.mp3",
+              "caption": "The door locks from outside.",
+              "narration": "Elena pulls the file to her chest and runs, Marcus shielding her from behind. But the exit door is already swinging shut—locked from the outside.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep3/scene8.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep3/scene8.mp3",
+              "caption": "'Finish the job. Both of them.'",
+              "narration": "A phone buzzes in Marcus's pocket. The screen glows with a single message from his employer: 'Finish the job. Both of them.' Elena reads it over his shoulder—and the truth freezes her heart.",
+              "durationSec": 14
             }
           ]
         }
