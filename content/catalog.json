@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T23:56:47.570Z",
+  "updatedAt": "2026-12-11T02:23:45.614Z",
   "series": [
     {
       "id": "contract-bride",
@@ -8972,6 +8972,69 @@
               "caption": "'Finish the job. Both of them.'",
               "narration": "A phone buzzes in Marcus's pocket. The screen glows with a single message from his employer: 'Finish the job. Both of them.' Elena reads it over his shoulder—and the truth freezes her heart.",
               "durationSec": 14
+            }
+          ]
+        },
+        {
+          "id": "the-bodyguard-who-shared-her-blood-ep4",
+          "index": 4,
+          "title": "He Guards the Girl He Was Raised to Hate",
+          "scenes": [
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep4/scene1.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep4/scene1.mp3",
+              "caption": "My twin brother. Alive.",
+              "narration": "The birth certificate trembles in Elena's hands. Marcus stands before her, the man she hired to die for her—now the brother she was told was buried at birth.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep4/scene2.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep4/scene2.mp3",
+              "caption": "Raised to hate you.",
+              "narration": "\"They told my mother you died,\" Marcus says. \"The family that raised me—they taught me to hate your name.\"",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep4/scene3.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep4/scene3.mp3",
+              "caption": "Everything was a lie.",
+              "narration": "Elena staggers back. Every memory of her 'perfect' family curdles into suspicion. Who hid him? And why?",
+              "durationSec": 8
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep4/scene4.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep4/scene4.mp3",
+              "caption": "They found us.",
+              "narration": "Suddenly Marcus freezes—headlights sweep the window. \"They followed me here,\" he breathes, drawing his pistol.",
+              "durationSec": 7
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep4/scene5.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep4/scene5.mp3",
+              "caption": "They want us both dead.",
+              "narration": "\"Whoever faked your death still wants you gone,\" Marcus growls, pulling Elena down. \"And now they want me too.\"",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep4/scene6.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep4/scene6.mp3",
+              "caption": "Father is calling.",
+              "narration": "A phone buzzes on the table. Elena glances at the screen—it's her own father calling. Marcus's jaw tightens. \"Don't answer.\"",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep4/scene7.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep4/scene7.mp3",
+              "caption": "My father wants me dead.",
+              "narration": "\"He's the one who hired the men outside,\" Marcus says. Elena's heart shatters. The father she loved ordered her death.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep4/scene8.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep4/scene8.mp3",
+              "caption": "Hello, children.",
+              "narration": "The door explodes inward. Masked men storm in. Marcus shoves Elena behind him—then a familiar voice cuts the chaos: \"Hello, children.\" Their father steps through the smoke.",
+              "durationSec": 12
             }
           ]
         }
