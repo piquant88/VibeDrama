@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T02:23:45.614Z",
+  "updatedAt": "2026-12-12T02:15:31.589Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9035,6 +9035,69 @@
               "caption": "Hello, children.",
               "narration": "The door explodes inward. Masked men storm in. Marcus shoves Elena behind him—then a familiar voice cuts the chaos: \"Hello, children.\" Their father steps through the smoke.",
               "durationSec": 12
+            }
+          ]
+        },
+        {
+          "id": "the-bodyguard-who-shared-her-blood-ep5",
+          "index": 5,
+          "title": "The Night Her Father's Safe Opened",
+          "scenes": [
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep5/scene1.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep5/scene1.mp3",
+              "caption": "Some doors should stay locked.",
+              "narration": "Midnight bleeds through the mansion windows as Elena creeps toward her dead father's study. The safe he swore held only business papers now calls to her like a wound.",
+              "durationSec": 13
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep5/scene2.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep5/scene2.mp3",
+              "caption": "He knows more than he says.",
+              "narration": "Marcus follows in silence, his broad shoulders filling the doorway. He is the bodyguard who took a bullet for her—and the brother she never knew lived.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep5/scene3.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep5/scene3.mp3",
+              "caption": "Her father's final secret.",
+              "narration": "Her trembling fingers find the combination her father whispered on his deathbed. The lock clicks like a gunshot in the stillness.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep5/scene4.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep5/scene4.mp3",
+              "caption": "Two children. One grave that's empty.",
+              "narration": "Inside lie two birth certificates, bound together—hers, and one for a twin boy stamped 'DECEASED.' But the ink tells a different lie.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep5/scene5.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep5/scene5.mp3",
+              "caption": "He is the dead twin.",
+              "narration": "Behind her, Marcus freezes—because he recognizes the name typed on that second page. It is his own.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep5/scene6.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep5/scene6.mp3",
+              "caption": "The betrayal has a face she trusts.",
+              "narration": "Elena turns, catching the devastation on his face. 'You knew,' she breathes. 'You've known all along.'",
+              "durationSec": 7
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep5/scene7.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep5/scene7.mp3",
+              "caption": "The one who buried the truth returns.",
+              "narration": "Suddenly headlights flood the windows—a car that shouldn't exist roars up the drive. The man who faked their deaths has come home.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep5/scene8.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep5/scene8.mp3",
+              "caption": "To be continued…",
+              "narration": "Marcus shoves Elena behind him, pistol drawn, as the study door handle begins to turn. 'Whatever happens,' he whispers, 'don't tell him I'm alive.'",
+              "durationSec": 11
             }
           ]
         }
