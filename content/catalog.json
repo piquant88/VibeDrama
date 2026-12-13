@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T02:15:31.589Z",
+  "updatedAt": "2026-12-13T00:58:03.184Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9098,6 +9098,69 @@
               "caption": "To be continued…",
               "narration": "Marcus shoves Elena behind him, pistol drawn, as the study door handle begins to turn. 'Whatever happens,' he whispers, 'don't tell him I'm alive.'",
               "durationSec": 11
+            }
+          ]
+        },
+        {
+          "id": "the-bodyguard-who-shared-her-blood-ep6",
+          "index": 6,
+          "title": "Two Heartbeats, One Stolen Inheritance",
+          "scenes": [
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep6/scene1.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep6/scene1.mp3",
+              "caption": "The safe was never meant to open.",
+              "narration": "The safe hangs open like a wound, spilling secrets her father buried for twenty-five years. In the stranger's hands, a document that could unmake her entire fortune.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep6/scene2.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep6/scene2.mp3",
+              "caption": "Twins. Born the same night.",
+              "narration": "'This is a second birth certificate,' he whispers. 'Twins. A boy and a girl, born the same night.' Elena's world tilts on its axis.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep6/scene3.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep6/scene3.mp3",
+              "caption": "The same scar. The same blood.",
+              "narration": "She touches the scar on her collarbone—the twin of the one on his. The truth she feared now screams inside her chest.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep6/scene4.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep6/scene4.mp3",
+              "caption": "I was raised to hate you.",
+              "narration": "'You were the one I was raised to destroy,' Adrian confesses, voice breaking. 'They told me you stole everything that should've been mine.'",
+              "durationSec": 10
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep6/scene5.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep6/scene5.mp3",
+              "caption": "He's home. Too soon.",
+              "narration": "Headlights slice through the window. Her father's car returns early—and he can never know the safe was touched.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep6/scene6.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep6/scene6.mp3",
+              "caption": "One page left behind.",
+              "narration": "They scramble to hide the papers, but one page slips beneath the desk—evidence their secret can't contain.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep6/scene7.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep6/scene7.mp3",
+              "caption": "He recognizes the dead son.",
+              "narration": "The study door swings open. Her father fills the frame—and his eyes land not on the safe, but on Adrian's face.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep6/scene8.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep6/scene8.mp3",
+              "caption": "I watched them bury you.",
+              "narration": "'It's not possible,' her father breathes. 'I watched them bury you.' And in his trembling hand, a gun rises toward his own son.",
+              "durationSec": 10
             }
           ]
         }
