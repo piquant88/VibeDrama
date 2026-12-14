@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T00:58:03.184Z",
+  "updatedAt": "2026-12-14T00:38:17.400Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9160,6 +9160,69 @@
               "audio": "the-bodyguard-who-shared-her-blood/ep6/scene8.mp3",
               "caption": "I watched them bury you.",
               "narration": "'It's not possible,' her father breathes. 'I watched them bury you.' And in his trembling hand, a gun rises toward his own son.",
+              "durationSec": 10
+            }
+          ]
+        },
+        {
+          "id": "the-bodyguard-who-shared-her-blood-ep7",
+          "index": 7,
+          "title": "The Betrayal Behind the Bulletproof Glass",
+          "scenes": [
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep7/scene1.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep7/scene1.mp3",
+              "caption": "The truth was always behind the glass.",
+              "narration": "Elena stands behind the bulletproof glass of her father's office, the stolen inheritance documents trembling in her hands. The man she trusted with her life has secrets written in blood.",
+              "durationSec": 13
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep7/scene2.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep7/scene2.mp3",
+              "caption": "Raised to hate. Born to protect.",
+              "narration": "Marcus watches her from the shadows, his jaw clenched, the matching scar on his neck burning like a brand. He was raised to destroy her—now he cannot.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep7/scene3.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep7/scene3.mp3",
+              "caption": "The same blood. The same scar.",
+              "narration": "She turns and sees the same scar on his throat—a mirror of her own. The birth certificate was never a lie.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep7/scene4.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep7/scene4.mp3",
+              "caption": "'You're my brother.'",
+              "narration": "'You're my brother,' she whispers, her voice shattering. Marcus lowers his weapon, the lie of his entire life collapsing around him.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep7/scene5.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep7/scene5.mp3",
+              "caption": "Someone doesn't want them together.",
+              "narration": "But behind them, her father's loyal enforcer raises a silenced gun. The family that stole everything will not let the twins reunite alive.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep7/scene6.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep7/scene6.mp3",
+              "caption": "The glass saves her life.",
+              "narration": "Marcus shoves Elena behind the glass just as the shot cracks. The bulletproof barrier spiderwebs, inches from her face.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep7/scene7.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep7/scene7.mp3",
+              "caption": "The mission was always her.",
+              "narration": "'He sent you to kill me,' Elena gasps, realization flooding her eyes. Marcus's silence is the most terrible confession of all.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep7/scene8.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep7/scene8.mp3",
+              "caption": "Blood or orders—he must choose now.",
+              "narration": "Then Marcus's phone lights up—a message from their father: 'Finish it, or she tells everyone the truth.' His finger hovers over the trigger.",
               "durationSec": 10
             }
           ]
