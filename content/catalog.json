@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T00:38:17.400Z",
+  "updatedAt": "2026-12-15T06:15:56.427Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9224,6 +9224,69 @@
               "caption": "Blood or orders—he must choose now.",
               "narration": "Then Marcus's phone lights up—a message from their father: 'Finish it, or she tells everyone the truth.' His finger hovers over the trigger.",
               "durationSec": 10
+            }
+          ]
+        },
+        {
+          "id": "the-bodyguard-who-shared-her-blood-ep8",
+          "index": 8,
+          "title": "She Learns Who Really Paid Him",
+          "scenes": [
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep8/scene1.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep8/scene1.mp3",
+              "caption": "Who really sent you to me?",
+              "narration": "Elena stares at the ledger her bodyguard left behind, each entry a fresh wound. The payments began long before she ever hired him.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep8/scene2.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep8/scene2.mp3",
+              "caption": "My mother... paid him?",
+              "narration": "The name at the top of the account freezes her blood. It is not a stranger's name—it is her own dead mother's.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep8/scene3.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep8/scene3.mp3",
+              "caption": "You weren't guarding me. You were watching me.",
+              "narration": "Marcus enters, broad-shouldered, the matching scar on his neck catching the light. He knows she has finally seen the truth.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep8/scene4.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep8/scene4.mp3",
+              "caption": "She hired me to find myself.",
+              "narration": "\"She hired me to protect the daughter she kept,\" he confesses. \"And to find the child she gave away—me.\"",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep8/scene5.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep8/scene5.mp3",
+              "caption": "She lied to both of us.",
+              "narration": "Elena recoils, the room spinning. The mother she mourned had been orchestrating everything from beyond the grave.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep8/scene6.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep8/scene6.mp3",
+              "caption": "But he's supposed to be dead.",
+              "narration": "A phone buzzes on the desk. The caller ID glows with a name that should belong to a corpse—her father, Victor.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep8/scene7.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep8/scene7.mp3",
+              "caption": "Your father hired me to end you.",
+              "narration": "Marcus grabs the phone, his jaw tightening. \"He's the one who paid me last,\" he whispers. \"And he wants you gone.\"",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep8/scene8.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep8/scene8.mp3",
+              "caption": "Stay behind me. Trust your brother.",
+              "narration": "The study door bursts open—armed men flood in, and Marcus shoves Elena behind him. The twins are out of time.",
+              "durationSec": 9
             }
           ]
         }
