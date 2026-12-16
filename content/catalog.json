@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T04:11:02.517Z",
+  "updatedAt": "2026-12-16T19:20:23.862Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9349,6 +9349,69 @@
               "audio": "the-bodyguard-who-shared-her-blood/ep9/scene8.mp3",
               "caption": "To be continued...",
               "narration": "A gunshot echoes through the cathedral—and Adrian collapses as Elena's scream fades to black.",
+              "durationSec": 7
+            }
+          ]
+        },
+        {
+          "id": "the-bodyguard-who-shared-her-blood-ep10",
+          "index": 10,
+          "title": "The Twin Who Chose Her Over the Fortune",
+          "scenes": [
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep10/scene1.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep10/scene1.mp3",
+              "caption": "We're twins. I never died.",
+              "narration": "The blood test confirms it—Adrian and Elena share the same blood, the same birth. The twin she was told died now stands before her, alive.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep10/scene2.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep10/scene2.mp3",
+              "caption": "Sign it, and the money is yours.",
+              "narration": "Their father's lawyer slides forward a contract—kill the inheritance claim, and Adrian walks away with half the fortune.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep10/scene3.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep10/scene3.mp3",
+              "caption": "Please. You're all the family I have.",
+              "narration": "Elena's eyes beg him silently. She has no one left but the brother she only just found.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep10/scene4.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep10/scene4.mp3",
+              "caption": "They raised me to destroy you.",
+              "narration": "Adrian remembers every lie he was raised on—taught to hate her, paid to betray her. But blood screams louder than money.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep10/scene5.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep10/scene5.mp3",
+              "caption": "I choose her. Keep your money.",
+              "narration": "He tears the contract in half. The fortune means nothing—he chooses the sister fate stole from him.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep10/scene6.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep10/scene6.mp3",
+              "caption": "Then you both die tonight.",
+              "narration": "The lawyer's smile turns cold. 'Then you've just signed both your death warrants.'",
+              "durationSec": 6
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep10/scene7.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep10/scene7.mp3",
+              "caption": "Stay behind me—whatever happens.",
+              "narration": "Steel doors slam shut, sealing the twins inside. Adrian shields Elena as armed men close in from every corner.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep10/scene8.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep10/scene8.mp3",
+              "caption": "No! Stay with me!",
+              "narration": "A gunshot echoes. Adrian staggers—and Elena's scream shatters the silence as everything goes dark.",
               "durationSec": 7
             }
           ]
