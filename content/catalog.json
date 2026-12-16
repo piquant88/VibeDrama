@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T06:15:56.427Z",
+  "updatedAt": "2026-12-16T04:11:02.517Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9287,6 +9287,69 @@
               "caption": "Stay behind me. Trust your brother.",
               "narration": "The study door bursts open—armed men flood in, and Marcus shoves Elena behind him. The twins are out of time.",
               "durationSec": 9
+            }
+          ]
+        },
+        {
+          "id": "the-bodyguard-who-shared-her-blood-ep9",
+          "index": 9,
+          "title": "Blood Test Results at the Altar",
+          "scenes": [
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep9/scene1.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep9/scene1.mp3",
+              "caption": "Stop the wedding—before you say a word.",
+              "narration": "Elena stands at the altar in white, trembling, as Adrian bursts through the cathedral doors clutching an envelope.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep9/scene2.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep9/scene2.mp3",
+              "caption": "He knew. He always knew.",
+              "narration": "\"The blood test, Elena—I had them run it twice,\" Adrian gasps. \"Marcus knew the truth before I did.\"",
+              "durationSec": 8
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep9/scene3.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep9/scene3.mp3",
+              "caption": "Don't listen to the hired help.",
+              "narration": "Marcus grips Elena's wrist, his charming mask cracking into something cold and desperate.",
+              "durationSec": 6
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep9/scene4.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep9/scene4.mp3",
+              "caption": "We share the same blood.",
+              "narration": "Adrian slams the paper onto the altar—a DNA match screaming the impossible. They are twins.",
+              "durationSec": 7
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep9/scene5.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep9/scene5.mp3",
+              "caption": "You're the twin they buried a lie for.",
+              "narration": "Elena's world tilts—the bodyguard who took a bullet for her is the brother she was told died at birth.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep9/scene6.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep9/scene6.mp3",
+              "caption": "This wedding is your execution.",
+              "narration": "\"If you marry him, the inheritance dies with you,\" Adrian warns. \"Marcus was paid to make sure of it.\"",
+              "durationSec": 9
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep9/scene7.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep9/scene7.mp3",
+              "caption": "Then I'll end both bloodlines tonight.",
+              "narration": "Marcus draws a pistol from his jacket, aiming it straight at the twins' shared heart.",
+              "durationSec": 7
+            },
+            {
+              "image": "the-bodyguard-who-shared-her-blood/ep9/scene8.jpg",
+              "audio": "the-bodyguard-who-shared-her-blood/ep9/scene8.mp3",
+              "caption": "To be continued...",
+              "narration": "A gunshot echoes through the cathedral—and Adrian collapses as Elena's scream fades to black.",
+              "durationSec": 7
             }
           ]
         }
