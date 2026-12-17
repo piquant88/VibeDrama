@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T19:20:23.862Z",
+  "updatedAt": "2026-12-17T15:40:23.216Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9413,6 +9413,92 @@
               "caption": "No! Stay with me!",
               "narration": "A gunshot echoes. Adrian staggers—and Elena's scream shatters the silence as everything goes dark.",
               "durationSec": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-pianist-who-buried-his-voice",
+      "title": "The Pianist Who Buried His Voice",
+      "tagline": "She sold her voice to save him—he married her enemy instead.",
+      "genre": "Revenge",
+      "cover": "the-pianist-who-buried-his-voice/cover.jpg",
+      "freeEpisodeCount": 3,
+      "coinsPerEpisode": 25,
+      "plannedEpisodeTitles": [
+        "The Night She Signed Away Her Song",
+        "The Groom at the Wrong Wedding",
+        "A Voice I Buried in His Name",
+        "The Rival Who Wears My Future",
+        "Three Words He Can't Remember",
+        "The Betrayal Behind the Curtain",
+        "Her Silence Has a Price Now",
+        "The Recording That Rewrites Everything",
+        "The Concert Where Masks Fall",
+        "Encore: The Debt He Finally Pays"
+      ],
+      "episodes": [
+        {
+          "id": "the-pianist-who-buried-his-voice-ep1",
+          "index": 1,
+          "title": "The Night She Signed Away Her Song",
+          "scenes": [
+            {
+              "image": "the-pianist-who-buried-his-voice/ep1/scene1.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep1/scene1.mp3",
+              "caption": "The night she signed away her song.",
+              "narration": "Elena presses her palm against the recording studio glass, her voice the only treasure she has left to sell. Tonight she will trade her song to save the man she loves.",
+              "durationSec": 13
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep1/scene2.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep1/scene2.mp3",
+              "caption": "He never knew what she gave up.",
+              "narration": "Across the city, Adrian lies in a hospital bed, his pianist's hands bandaged, unaware of the price being paid for his survival.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep1/scene3.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep1/scene3.mp3",
+              "caption": "One signature. Everything lost.",
+              "narration": "The contract waits on the mahogany desk, its ink as dark as a tomb. One signature, and Elena's voice belongs to another forever.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep1/scene4.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep1/scene4.mp3",
+              "caption": "Her enemy sets the terms.",
+              "narration": "From the shadows emerges Vivienne, her rival, smiling like a serpent. 'His life for your silence,' she whispers. 'A fair trade, don't you think?'",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep1/scene5.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep1/scene5.mp3",
+              "caption": "She signs away her soul.",
+              "narration": "Elena signs. Her hand shakes as the pen bleeds away the only voice she ever had. For him, she would burn the whole world.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep1/scene6.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep1/scene6.mp3",
+              "caption": "The man she saved... marries another.",
+              "narration": "Weeks later, healed and radiant, Adrian stands at the altar. But the bride beneath the veil is not Elena.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep1/scene7.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep1/scene7.mp3",
+              "caption": "The bride is her enemy.",
+              "narration": "Elena watches from the back pew, her lips moving but no sound escaping. The veil lifts—revealing Vivienne's triumphant smile.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep1/scene8.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep1/scene8.mp3",
+              "caption": "Does he remember who saved him?",
+              "narration": "Her scream dies in her ruined throat. And as Adrian's eyes meet hers across the chapel, a flicker of recognition breaks his smile—does he finally remember the voice that saved him?",
+              "durationSec": 13
             }
           ]
         }
