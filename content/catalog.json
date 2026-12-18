@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T15:40:23.216Z",
+  "updatedAt": "2026-12-18T15:39:12.863Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9498,6 +9498,69 @@
               "audio": "the-pianist-who-buried-his-voice/ep1/scene8.mp3",
               "caption": "Does he remember who saved him?",
               "narration": "Her scream dies in her ruined throat. And as Adrian's eyes meet hers across the chapel, a flicker of recognition breaks his smile—does he finally remember the voice that saved him?",
+              "durationSec": 13
+            }
+          ]
+        },
+        {
+          "id": "the-pianist-who-buried-his-voice-ep2",
+          "index": 2,
+          "title": "The Groom at the Wrong Wedding",
+          "scenes": [
+            {
+              "image": "the-pianist-who-buried-his-voice/ep2/scene1.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep2/scene1.mp3",
+              "caption": "She gave her voice to save him.",
+              "narration": "Elena stands at the chapel doors, her throat scarred silent, watching the man she saved walk toward another woman. The voice she traded for his life can no longer scream his name.",
+              "durationSec": 14
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep2/scene2.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep2/scene2.mp3",
+              "caption": "The groom never knew the price.",
+              "narration": "At the altar waits Adrian, the pianist with raven-black hair and haunted dark eyes, his hands that once played for her now trembling. He does not know who bought his survival.",
+              "durationSec": 13
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep2/scene3.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep2/scene3.mp3",
+              "caption": "Her enemy wears the veil.",
+              "narration": "Beside him stands Victoria, the bride draped in white silk, lips curved in triumph. The woman who destroyed Elena's family now claims the man Elena bled for.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep2/scene4.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep2/scene4.mp3",
+              "caption": "The contract that buried her song.",
+              "narration": "Elena's fingers clutch the signed contract that stole her song. Every step down the aisle is a knife, every vow a grave she digs herself.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep2/scene5.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep2/scene5.mp3",
+              "caption": "He remembers something.",
+              "narration": "Then Adrian's eyes lift and meet hers across the crowded hall. A flicker of recognition, a ghost of a melody only they once shared.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep2/scene6.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep2/scene6.mp3",
+              "caption": "The enemy senses the truth.",
+              "narration": "Victoria's grip tightens on his arm, her nails white against his sleeve. She senses the past clawing its way into her perfect wedding.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep2/scene7.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep2/scene7.mp3",
+              "caption": "She screams, but nothing comes.",
+              "narration": "Elena opens her mouth to cry out—but only silence escapes the scar at her throat. The voice that could stop this wedding is gone forever.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep2/scene8.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep2/scene8.mp3",
+              "caption": "A stranger stands to object.",
+              "narration": "Then the priest asks if anyone objects—and a stranger in black rises from the pews, holding the very contract Elena signed. 'This marriage,' he declares, 'was built on her stolen voice.'",
               "durationSec": 13
             }
           ]
