@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T15:39:12.863Z",
+  "updatedAt": "2026-12-19T14:54:28.500Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9562,6 +9562,69 @@
               "caption": "A stranger stands to object.",
               "narration": "Then the priest asks if anyone objects—and a stranger in black rises from the pews, holding the very contract Elena signed. 'This marriage,' he declares, 'was built on her stolen voice.'",
               "durationSec": 13
+            }
+          ]
+        },
+        {
+          "id": "the-pianist-who-buried-his-voice-ep3",
+          "index": 3,
+          "title": "A Voice I Buried in His Name",
+          "scenes": [
+            {
+              "image": "the-pianist-who-buried-his-voice/ep3/scene1.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep3/scene1.mp3",
+              "caption": "She gave everything to save him.",
+              "narration": "The concert hall glitters, but Elena cannot sing a single note. The contract she signed years ago stole her voice to pay for his life.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep3/scene2.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep3/scene2.mp3",
+              "caption": "He never knew what she sacrificed.",
+              "narration": "On that grand stage sits Adrian, the pianist she loved, his hands trembling over the keys. He never knew the price of his survival.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep3/scene3.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep3/scene3.mp3",
+              "caption": "Her rival wears the crown she bled for.",
+              "narration": "But beside him stands Vivienne—her enemy, now his wife—draped in diamonds bought with Elena's stolen song.",
+              "durationSec": 7
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep3/scene4.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep3/scene4.mp3",
+              "caption": "One note could end everything.",
+              "narration": "Vivienne leans close, her whisper a blade. 'Sing one note,' she hisses, 'and the contract destroys you both.'",
+              "durationSec": 8
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep3/scene5.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep3/scene5.mp3",
+              "caption": "The voice she buried in his name.",
+              "narration": "Elena presses a hand to her throat, remembering the night she whispered goodbye to her gift. Every memory burns like fire.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep3/scene6.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep3/scene6.mp3",
+              "caption": "He finally sees her.",
+              "narration": "Then Adrian's eyes lift and find hers across the crowd. Something ancient and unspoken flickers between them.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep3/scene7.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep3/scene7.mp3",
+              "caption": "'Elena…'",
+              "narration": "His fingers stop mid-song. In the stunned silence, he rises and speaks the one word she never thought he remembered—her name.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep3/scene8.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep3/scene8.mp3",
+              "caption": "The secret that could destroy them all.",
+              "narration": "Vivienne's smile shatters as she pulls a folded contract from her glove. 'Say another word,' she warns, 'and I expose what you truly did to save him.'",
+              "durationSec": 12
             }
           ]
         }
