@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:54:28.500Z",
+  "updatedAt": "2026-12-20T15:06:38.285Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9625,6 +9625,69 @@
               "caption": "The secret that could destroy them all.",
               "narration": "Vivienne's smile shatters as she pulls a folded contract from her glove. 'Say another word,' she warns, 'and I expose what you truly did to save him.'",
               "durationSec": 12
+            }
+          ]
+        },
+        {
+          "id": "the-pianist-who-buried-his-voice-ep4",
+          "index": 4,
+          "title": "The Rival Who Wears My Future",
+          "scenes": [
+            {
+              "image": "the-pianist-who-buried-his-voice/ep4/scene1.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep4/scene1.mp3",
+              "caption": "She's singing MY life's work.",
+              "narration": "Elena stands frozen in the concert hall's shadow, watching the woman who stole everything glide across the stage. The program bears a name that should have been hers.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep4/scene2.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep4/scene2.mp3",
+              "caption": "That melody was born from my pain.",
+              "narration": "Vivienne lifts her chin and begins to sing the aria Elena composed in silence. Every note is a theft carved from Elena's severed voice.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep4/scene3.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep4/scene3.mp3",
+              "caption": "He plays for her now.",
+              "narration": "Adrian, the pianist she once saved, sits at the grand piano accompanying her rival. His fingers betray the woman who gave up her song for his life.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep4/scene4.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep4/scene4.mp3",
+              "caption": "I traded my voice for his breath.",
+              "narration": "Elena presses a hand to her scarred throat, remembering the price she paid in that cold surgeon's room. Silence was supposed to buy his happiness—not her ruin.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep4/scene5.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep4/scene5.mp3",
+              "caption": "You handed me your whole life.",
+              "narration": "Backstage, Vivienne finds Elena and smiles like a blade. 'You gave me your voice, your man, your future—how does it feel to be nothing?'",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep4/scene6.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep4/scene6.mp3",
+              "caption": "But you never read the fine print.",
+              "narration": "Elena pulls a folded contract from her coat, her hands trembling with buried fury. The signature at the bottom reveals a secret that could burn them all.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep4/scene7.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep4/scene7.mp3",
+              "caption": "Adrian: Where did you get that?",
+              "narration": "Adrian steps into the corridor and freezes, recognizing the document in Elena's grip. His face drains white as the truth he hid comes rushing back.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep4/scene8.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep4/scene8.mp3",
+              "caption": "My voice... it's coming back.",
+              "narration": "Elena finally opens her mouth to speak—and a cracked, impossible whisper escapes the throat that was supposed to be forever silent. The room falls deathly still.",
+              "durationSec": 11
             }
           ]
         }
