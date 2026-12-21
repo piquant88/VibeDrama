@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T15:06:38.285Z",
+  "updatedAt": "2026-12-21T18:42:29.091Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9688,6 +9688,69 @@
               "caption": "My voice... it's coming back.",
               "narration": "Elena finally opens her mouth to speak—and a cracked, impossible whisper escapes the throat that was supposed to be forever silent. The room falls deathly still.",
               "durationSec": 11
+            }
+          ]
+        },
+        {
+          "id": "the-pianist-who-buried-his-voice-ep5",
+          "index": 5,
+          "title": "Three Words He Can't Remember",
+          "scenes": [
+            {
+              "image": "the-pianist-who-buried-his-voice/ep5/scene1.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep5/scene1.mp3",
+              "caption": "Three words he can't remember",
+              "narration": "Three words sit frozen on his tongue — the ones he whispered the night she sang him back to life. But Julian cannot remember whose voice carried them.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep5/scene2.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep5/scene2.mp3",
+              "caption": "The voice she buried",
+              "narration": "Elena stands in the shadows, her scarred throat wrapped in silk, listening to the melody she once gave her voice to save. Every note is a wound reopening.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep5/scene3.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep5/scene3.mp3",
+              "caption": "The rival who wears my future",
+              "narration": "At his side glides Vivienne, radiant in white, the woman who stole the future Elena paid for in silence. Her smile is a blade wrapped in diamonds.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep5/scene4.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep5/scene4.mp3",
+              "caption": "That melody... he knows it",
+              "narration": "Julian's fingers strike a chord that stops his heart — the exact phrase Elena once hummed over his hospital bed. The memory claws toward the surface.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep5/scene5.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep5/scene5.mp3",
+              "caption": "She knows everything",
+              "narration": "Vivienne's grip tightens. She alone knows the truth buried in a signed contract — and she will burn the world before Julian remembers Elena's name.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep5/scene6.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep5/scene6.mp3",
+              "caption": "She mouths the words",
+              "narration": "Their eyes finally meet across the crowded hall. Elena cannot speak his name — but her trembling lips form the three words he's been chasing.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep5/scene7.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep5/scene7.mp3",
+              "caption": "'I know you...'",
+              "narration": "Julian rises, drawn to her like a drowning man to air. 'I know you,' he breathes. 'I've always known you.' The whole room holds its breath.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep5/scene8.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep5/scene8.mp3",
+              "caption": "The secret detonates",
+              "narration": "But before his hand can touch hers, Vivienne's voice slices the air: 'Darling, she's the woman who signed your life away — and she's carrying our family's secret.' Elena's knees buckle.",
+              "durationSec": 13
             }
           ]
         }
