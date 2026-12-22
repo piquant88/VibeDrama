@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T18:42:29.091Z",
+  "updatedAt": "2026-12-22T16:32:05.407Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9750,6 +9750,69 @@
               "audio": "the-pianist-who-buried-his-voice/ep5/scene8.mp3",
               "caption": "The secret detonates",
               "narration": "But before his hand can touch hers, Vivienne's voice slices the air: 'Darling, she's the woman who signed your life away — and she's carrying our family's secret.' Elena's knees buckle.",
+              "durationSec": 13
+            }
+          ]
+        },
+        {
+          "id": "the-pianist-who-buried-his-voice-ep6",
+          "index": 6,
+          "title": "The Betrayal Behind the Curtain",
+          "scenes": [
+            {
+              "image": "the-pianist-who-buried-his-voice/ep6/scene1.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep6/scene1.mp3",
+              "caption": "She saved him—he toasts her enemy.",
+              "narration": "Elena stands frozen behind the velvet curtain, watching the man she saved toast another woman. Every note of her sacrificed voice screams inside her silent throat.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep6/scene2.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep6/scene2.mp3",
+              "caption": "He doesn't know what she gave up.",
+              "narration": "Adrian raises his glass to Vivienne, unaware the mute woman trembling nearby traded her song for his very life. His fingers, once a pianist's, now toast a lie.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep6/scene3.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep6/scene3.mp3",
+              "caption": "The bride knows the truth.",
+              "narration": "Vivienne's cold eyes find Elena across the hall, and a cruel smile curves her lips. She knows exactly whose voice bought this fairy tale.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep6/scene4.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep6/scene4.mp3",
+              "caption": "The betrayal was planned all along.",
+              "narration": "Backstage, Elena uncovers a hidden contract—proof Vivienne engineered the night she lost her song. The betrayal was never an accident.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep6/scene5.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep6/scene5.mp3",
+              "caption": "His signature. He sold her first.",
+              "narration": "The signature at the bottom freezes her blood—it is Adrian's own hand. The man she bled for sold her first.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep6/scene6.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep6/scene6.mp3",
+              "caption": "She confronts him in front of everyone.",
+              "narration": "She storms the stage, thrusting the paper before Adrian, her silent lips forming words she can no longer speak. The whole ballroom falls deathly quiet.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep6/scene7.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep6/scene7.mp3",
+              "caption": "He finally remembers everything.",
+              "narration": "Adrian's face drains white as recognition floods back—the three words he could never remember were her name, her love, her voice. His glass shatters on the marble.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep6/scene8.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep6/scene8.mp3",
+              "caption": "The thief sings with her stolen voice.",
+              "narration": "Then Vivienne steps forward, lifting a microphone, and begins to sing—in Elena's stolen voice. The crowd erupts, and Elena collapses as her own song betrays her from another's throat.",
               "durationSec": 13
             }
           ]
