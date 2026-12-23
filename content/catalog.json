@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T16:32:05.407Z",
+  "updatedAt": "2026-12-23T16:22:18.422Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9814,6 +9814,69 @@
               "caption": "The thief sings with her stolen voice.",
               "narration": "Then Vivienne steps forward, lifting a microphone, and begins to sing—in Elena's stolen voice. The crowd erupts, and Elena collapses as her own song betrays her from another's throat.",
               "durationSec": 13
+            }
+          ]
+        },
+        {
+          "id": "the-pianist-who-buried-his-voice-ep7",
+          "index": 7,
+          "title": "Her Silence Has a Price Now",
+          "scenes": [
+            {
+              "image": "the-pianist-who-buried-his-voice/ep7/scene1.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep7/scene1.mp3",
+              "caption": "The silence she bought with blood.",
+              "narration": "Elena stands backstage, her throat scarred where her voice once lived. Tonight, the woman who stole everything dares to sing her song.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep7/scene2.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep7/scene2.mp3",
+              "caption": "He forgot the song she died for.",
+              "narration": "On the grand piano sits Adrian, the man she saved. His fingers tremble over keys he no longer remembers playing for her.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep7/scene3.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep7/scene3.mp3",
+              "caption": "The thief wears my future.",
+              "narration": "Vivian glides onstage in white silk, wearing Elena's stolen melody like a crown. 'This song,' she whispers, 'was always meant to be mine.'",
+              "durationSec": 10
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep7/scene4.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep7/scene4.mp3",
+              "caption": "Her silence has a price now.",
+              "narration": "From the shadows, Elena presses a hidden recorder. The contract that sold her silence crackles to life through every speaker.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep7/scene5.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep7/scene5.mp3",
+              "caption": "The truth plays louder than music.",
+              "narration": "The crowd gasps as the recording exposes Vivian's lie. Adrian's hands freeze mid-chord, memory clawing back through the fog.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep7/scene6.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep7/scene6.mp3",
+              "caption": "A promise written in blood.",
+              "narration": "Vivian whirls toward the wings, fury twisting her beauty. 'You promised to disappear,' she hisses. 'You signed it in blood.'",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep7/scene7.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep7/scene7.mp3",
+              "caption": "The voice she buried breathes again.",
+              "narration": "Elena steps into the light at last, lips moving—but no sound comes. Then, impossibly, a single broken note escapes her ruined throat.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep7/scene8.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep7/scene8.mp3",
+              "caption": "Who pulled the trigger?",
+              "narration": "Adrian rises, whispering the three words he forgot. But a red dot blooms on Vivian's gown—a gunshot echoes, and the lights go black.",
+              "durationSec": 10
             }
           ]
         }
