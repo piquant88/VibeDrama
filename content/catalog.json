@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T16:22:18.422Z",
+  "updatedAt": "2026-12-24T16:12:48.736Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9877,6 +9877,69 @@
               "caption": "Who pulled the trigger?",
               "narration": "Adrian rises, whispering the three words he forgot. But a red dot blooms on Vivian's gown—a gunshot echoes, and the lights go black.",
               "durationSec": 10
+            }
+          ]
+        },
+        {
+          "id": "the-pianist-who-buried-his-voice-ep8",
+          "index": 8,
+          "title": "The Recording That Rewrites Everything",
+          "scenes": [
+            {
+              "image": "the-pianist-who-buried-his-voice/ep8/scene1.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep8/scene1.mp3",
+              "caption": "The voice she sold still breathes.",
+              "narration": "In the dim archive of the recording studio, Elena presses play on a cassette she was never meant to find. A voice fills the room—her own voice, buried five years ago.",
+              "durationSec": 13
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep8/scene2.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep8/scene2.mp3",
+              "caption": "The song was never hers.",
+              "narration": "Adrian, the pianist, hears it from the hallway and his fingers go cold. The melody is the lullaby he swore his wife composed.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep8/scene3.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep8/scene3.mp3",
+              "caption": "Proof she thought was destroyed.",
+              "narration": "The recording's timestamp screams the truth—it predates his wedding by weeks. Vivienne stole Elena's voice and sold it as her own.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep8/scene4.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep8/scene4.mp3",
+              "caption": "The thief returns for her secret.",
+              "narration": "Vivienne appears in the doorway, her crimson gown like a wound. 'That tape burned years ago,' she hisses, but her eyes betray the lie.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep8/scene5.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep8/scene5.mp3",
+              "caption": "One line she can never sing.",
+              "narration": "Adrian steps between them, the lullaby still echoing. 'Sing the first line,' he commands his wife. Silence. Vivienne cannot.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep8/scene6.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep8/scene6.mp3",
+              "caption": "Her buried voice rises again.",
+              "narration": "Elena opens her mouth and, for the first time in five years, the stolen melody pours out—raw, real, undeniable. Adrian's world shatters in a single note.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep8/scene7.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep8/scene7.mp3",
+              "caption": "Every promise built on theft.",
+              "narration": "Vivienne lunges for the tape, but Adrian catches her wrist. 'You married me on a lie you sang,' he whispers, betrayal hardening into rage.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep8/scene8.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep8/scene8.mp3",
+              "caption": "The lie runs deeper than anyone knew.",
+              "narration": "Then the studio phone rings—and a stranger's voice says the contract that stole Elena's song was never signed by her at all. Someone forged everything. The line goes dead.",
+              "durationSec": 13
             }
           ]
         }
