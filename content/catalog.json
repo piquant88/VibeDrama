@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T16:12:48.736Z",
+  "updatedAt": "2026-12-25T16:19:01.829Z",
   "series": [
     {
       "id": "contract-bride",
@@ -9940,6 +9940,69 @@
               "caption": "The lie runs deeper than anyone knew.",
               "narration": "Then the studio phone rings—and a stranger's voice says the contract that stole Elena's song was never signed by her at all. Someone forged everything. The line goes dead.",
               "durationSec": 13
+            }
+          ]
+        },
+        {
+          "id": "the-pianist-who-buried-his-voice-ep9",
+          "index": 9,
+          "title": "The Concert Where Masks Fall",
+          "scenes": [
+            {
+              "image": "the-pianist-who-buried-his-voice/ep9/scene1.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep9/scene1.mp3",
+              "caption": "The concert begins. Her silence ends.",
+              "narration": "The grand hall glitters, but Elara's heart is ice. Tonight, the man who sold her voice will finally hear the truth.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep9/scene2.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep9/scene2.mp3",
+              "caption": "He plays the song he can't remember.",
+              "narration": "At the piano sits Adrian, the man she loved, the man who forgot her. His fingers tremble over the keys.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep9/scene3.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep9/scene3.mp3",
+              "caption": "Her enemy watches from the front row.",
+              "narration": "In the front row, Vivienne smiles like a blade. The rival who stole Elara's future wears victory like perfume.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep9/scene4.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep9/scene4.mp3",
+              "caption": "The voice they tried to erase returns.",
+              "narration": "Then the hidden recording crackles through the speakers—Elara's buried voice, pure and aching, filling every corner.",
+              "durationSec": 7
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep9/scene5.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep9/scene5.mp3",
+              "caption": "\"That's... her. It was always her.\"",
+              "narration": "Adrian's hands freeze. He knows that voice. The memory he lost roars back like a tide.",
+              "durationSec": 7
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep9/scene6.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep9/scene6.mp3",
+              "caption": "The truth tears off her mask.",
+              "narration": "Vivienne's mask shatters. She lunges to stop the recording, but a thousand eyes have already turned to her.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep9/scene7.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep9/scene7.mp3",
+              "caption": "She breaks her silence—on her terms.",
+              "narration": "Elara steps into the light at last, lips parting. For the first time in years, she chooses to speak.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep9/scene8.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep9/scene8.mp3",
+              "caption": "One word. Then everything shatters.",
+              "narration": "But as her first word echoes, a gunshot cracks from the balcony—and the chandelier begins to fall.",
+              "durationSec": 8
             }
           ]
         }
