@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T16:19:01.829Z",
+  "updatedAt": "2026-12-26T15:34:31.039Z",
   "series": [
     {
       "id": "contract-bride",
@@ -10003,6 +10003,69 @@
               "caption": "One word. Then everything shatters.",
               "narration": "But as her first word echoes, a gunshot cracks from the balcony—and the chandelier begins to fall.",
               "durationSec": 8
+            }
+          ]
+        },
+        {
+          "id": "the-pianist-who-buried-his-voice-ep10",
+          "index": 10,
+          "title": "Encore: The Debt He Finally Pays",
+          "scenes": [
+            {
+              "image": "the-pianist-who-buried-his-voice/ep10/scene1.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep10/scene1.mp3",
+              "caption": "The truth plays for everyone to hear.",
+              "narration": "Elena stands center stage, the recording still echoing through the silent concert hall. The lie he built has finally crumbled before a thousand witnesses.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep10/scene2.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep10/scene2.mp3",
+              "caption": "He finally remembers her voice.",
+              "narration": "Adrian rises from the piano, his hands trembling. For three years he silenced her name, and now that name is all anyone can speak.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep10/scene3.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep10/scene3.mp3",
+              "caption": "The enemy watches her kingdom fall.",
+              "narration": "Vivian, his bride, clutches the contract she thought she'd buried. Her empire of lies is dissolving under the weight of one recorded confession.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep10/scene4.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep10/scene4.mp3",
+              "caption": "He walks back to the one he betrayed.",
+              "narration": "Adrian crosses the stage toward Elena, every step a debt long overdue. 'I heard it,' he whispers. 'I heard your voice in every song I ever stole.'",
+              "durationSec": 12
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep10/scene5.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep10/scene5.mp3",
+              "caption": "She refuses the hand that broke her.",
+              "narration": "Elena steps back, her composure a blade. 'You paid with my silence,' she says. 'Now the debt is yours alone.'",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep10/scene6.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep10/scene6.mp3",
+              "caption": "The contract was never the end.",
+              "narration": "Vivian lunges forward, screaming that the contract makes Elena's voice her property forever. Security moves, but the damage is already immortal.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep10/scene7.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep10/scene7.mp3",
+              "caption": "A third voice enters the war.",
+              "narration": "Then the hall's giant screen flickers alive on its own, playing a second recording no one knew existed—a voice that is neither Elena's nor Adrian's.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-pianist-who-buried-his-voice/ep10/scene8.jpg",
+              "audio": "the-pianist-who-buried-his-voice/ep10/scene8.mp3",
+              "caption": "The dead have come to collect.",
+              "narration": "A shadowed figure steps from the wings, holding the master tape. 'The real debt,' he says, 'was never his to pay.' Elena's heart stops as she recognizes the face she buried years ago.",
+              "durationSec": 14
             }
           ]
         }
