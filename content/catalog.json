@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T15:34:31.039Z",
+  "updatedAt": "2026-12-27T15:56:24.325Z",
   "series": [
     {
       "id": "contract-bride",
@@ -10066,6 +10066,92 @@
               "caption": "The dead have come to collect.",
               "narration": "A shadowed figure steps from the wings, holding the master tape. 'The real debt,' he says, 'was never his to pay.' Elena's heart stops as she recognizes the face she buried years ago.",
               "durationSec": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-surgeon-s-secret-heir",
+      "title": "The Surgeon's Secret Heir",
+      "tagline": "She stitched the dying stranger back together—then learned he owned the empire that destroyed her family.",
+      "genre": "Revenge",
+      "cover": "the-surgeon-s-secret-heir/cover.jpg",
+      "freeEpisodeCount": 3,
+      "coinsPerEpisode": 25,
+      "plannedEpisodeTitles": [
+        "The Man She Wasn't Supposed to Save",
+        "A Scar That Spelled His Name",
+        "The Donor Who Was Already Dead",
+        "He Signed the Papers That Buried Her Mother",
+        "One Heartbeat From the Truth",
+        "The Betrayal Hidden in His Chart",
+        "She Operated on the Enemy's Heart",
+        "The Will That Named Her Killer",
+        "Blood on the Boardroom Floor",
+        "The Heir Nobody Counted On"
+      ],
+      "episodes": [
+        {
+          "id": "the-surgeon-s-secret-heir-ep1",
+          "index": 1,
+          "title": "The Man She Wasn't Supposed to Save",
+          "scenes": [
+            {
+              "image": "the-surgeon-s-secret-heir/ep1/scene1.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep1/scene1.mp3",
+              "caption": "A life hangs by a thread",
+              "narration": "Dr. Elena Cross has saved a hundred lives, but tonight the storm brings her a stranger half-dead on her operating table.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep1/scene2.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep1/scene2.mp3",
+              "caption": "Who is this dying man?",
+              "narration": "The man bleeding before her is a stranger—dark suit soaked crimson, a bullet buried near his heart.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep1/scene3.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep1/scene3.mp3",
+              "caption": "She refuses to lose him",
+              "narration": "Her hands tremble, then steady. She will not let death win—not tonight.",
+              "durationSec": 6
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep1/scene4.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep1/scene4.mp3",
+              "caption": "He survives the impossible",
+              "narration": "Hours later, the monitor steadies into a rhythm. Against all odds, the stranger breathes.",
+              "durationSec": 7
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep1/scene5.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep1/scene5.mp3",
+              "caption": "A name she knows too well",
+              "narration": "As he sleeps, his wallet slips to the floor. One card stops Elena's heart cold.",
+              "durationSec": 7
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep1/scene6.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep1/scene6.mp3",
+              "caption": "Her enemy, alive by her hands",
+              "narration": "Adrian Vale. The man who owns the empire that destroyed her family. The man she just saved.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep1/scene7.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep1/scene7.mp3",
+              "caption": "The empire that ruined everything",
+              "narration": "Memories flood back—her father's ruin, her mother's tears, all because of the name on that card.",
+              "durationSec": 7
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep1/scene8.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep1/scene8.mp3",
+              "caption": "Save him... or finish it?",
+              "narration": "His eyes flutter open, finding hers. 'You saved me,' he whispers. She grips the scalpel tighter.",
+              "durationSec": 7
             }
           ]
         }
