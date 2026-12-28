@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T15:56:24.325Z",
+  "updatedAt": "2026-12-28T19:51:43.921Z",
   "series": [
     {
       "id": "contract-bride",
@@ -10152,6 +10152,69 @@
               "caption": "Save him... or finish it?",
               "narration": "His eyes flutter open, finding hers. 'You saved me,' he whispers. She grips the scalpel tighter.",
               "durationSec": 7
+            }
+          ]
+        },
+        {
+          "id": "the-surgeon-s-secret-heir-ep2",
+          "index": 2,
+          "title": "A Scar That Spelled His Name",
+          "scenes": [
+            {
+              "image": "the-surgeon-s-secret-heir/ep2/scene1.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep2/scene1.mp3",
+              "caption": "He survived. But who is he?",
+              "narration": "Dr. Elena Vasquez watches the monitors steady at last. The stranger she pulled from death's edge finally breathes on his own.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep2/scene2.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep2/scene2.mp3",
+              "caption": "A scar shaped like a word.",
+              "narration": "As she cleans the wound along his ribs, her fingers freeze. An old scar, raised and deliberate, spells a name she knows too well.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep2/scene3.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep2/scene3.mp3",
+              "caption": "The name that destroyed everything.",
+              "narration": "'Thorne.' The name of the empire that crushed her father, that buried her family in debt and shame. It is carved into his very skin.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep2/scene4.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep2/scene4.mp3",
+              "caption": "They took it all from us.",
+              "narration": "Memories flood back—her father's ruined face, the foreclosure, the funeral. All of it traced to one ruthless dynasty.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep2/scene5.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep2/scene5.mp3",
+              "caption": "He owns the empire.",
+              "narration": "His phone buzzes on the tray. The screen glows: 'Mr. Thorne, the board is waiting for your signature.' Her enemy was in her hands all along.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep2/scene6.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep2/scene6.mp3",
+              "caption": "One decision. Life or revenge.",
+              "narration": "Her hands tremble over the IV line. One small adjustment, and the man who ruined her life would simply slip away.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep2/scene7.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep2/scene7.mp3",
+              "caption": "He's awake.",
+              "narration": "Suddenly his hand clamps around her wrist. His eyes snap open—piercing, alive, and staring straight into her soul.",
+              "durationSec": 8
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep2/scene8.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep2/scene8.mp3",
+              "caption": "He knows exactly who she is.",
+              "narration": "'You're not trying to save me,' he rasps, a cruel smile curling. 'You're the daughter of the man I destroyed.' How does he know her face?",
+              "durationSec": 11
             }
           ]
         }
