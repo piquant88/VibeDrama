@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T19:51:43.921Z",
+  "updatedAt": "2026-12-29T16:59:39.986Z",
   "series": [
     {
       "id": "contract-bride",
@@ -10215,6 +10215,69 @@
               "caption": "He knows exactly who she is.",
               "narration": "'You're not trying to save me,' he rasps, a cruel smile curling. 'You're the daughter of the man I destroyed.' How does he know her face?",
               "durationSec": 11
+            }
+          ]
+        },
+        {
+          "id": "the-surgeon-s-secret-heir-ep3",
+          "index": 3,
+          "title": "The Donor Who Was Already Dead",
+          "scenes": [
+            {
+              "image": "the-surgeon-s-secret-heir/ep3/scene1.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep3/scene1.mp3",
+              "caption": "The donor who saved him is dead.",
+              "narration": "Dr. Elena Vasquez stares at the blood-bank records, her hands trembling. The emergency donor who saved Adrian Cross died three years ago.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep3/scene2.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep3/scene2.mp3",
+              "caption": "The donor's name is my dead father.",
+              "narration": "The name on the file freezes her blood—it is her own father, who died the night the Cross empire buried him.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep3/scene3.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep3/scene3.mp3",
+              "caption": "He's awake—and he remembers nothing.",
+              "narration": "Down the hall, Adrian Cross wakes in his recovery bed, the scar that spells her family name throbbing beneath the bandages.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep3/scene4.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep3/scene4.mp3",
+              "caption": "Somebody faked the records.",
+              "narration": "Elena confronts the nurse, demanding the truth. Someone forged the donor paperwork to hide what really flowed into Adrian's veins.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep3/scene5.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep3/scene5.mp3",
+              "caption": "His brother authorized everything.",
+              "narration": "The nurse whispers a name before fleeing: Marcus Cross, Adrian's own brother, signed the order.",
+              "durationSec": 7
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep3/scene6.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep3/scene6.mp3",
+              "caption": "His bed is empty.",
+              "narration": "Elena races back to Adrian's room, needing answers only he can give. But the bed is empty, IV lines swaying.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep3/scene7.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep3/scene7.mp3",
+              "caption": "He knows exactly who I am.",
+              "narration": "A phone buzzes on the floor. The screen glows with a message: 'I know who you are, Elena Vasquez.'",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep3/scene8.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep3/scene8.mp3",
+              "caption": "He was never asleep at all.",
+              "narration": "Behind her, the door clicks shut. Adrian Cross stands there, pale but upright, a syringe gleaming in his hand.",
+              "durationSec": 9
             }
           ]
         }
