@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:59:39.986Z",
+  "updatedAt": "2026-12-30T19:44:52.877Z",
   "series": [
     {
       "id": "contract-bride",
@@ -10278,6 +10278,69 @@
               "caption": "He was never asleep at all.",
               "narration": "Behind her, the door clicks shut. Adrian Cross stands there, pale but upright, a syringe gleaming in his hand.",
               "durationSec": 9
+            }
+          ]
+        },
+        {
+          "id": "the-surgeon-s-secret-heir-ep4",
+          "index": 4,
+          "title": "He Signed the Papers That Buried Her Mother",
+          "scenes": [
+            {
+              "image": "the-surgeon-s-secret-heir/ep4/scene1.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep4/scene1.mp3",
+              "caption": "His name was on the papers that killed her mother.",
+              "narration": "Dr. Elena Cross grips the faded hospital file, her hands trembling. The signature at the bottom belongs to the man she saved three nights ago.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep4/scene2.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep4/scene2.mp3",
+              "caption": "'Transfer denied.' Two words that ended everything.",
+              "narration": "She reads the words again: 'Transfer denied. Patient uninsurable.' One cold decision. One silenced heartbeat.",
+              "durationSec": 7
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep4/scene3.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep4/scene3.mp3",
+              "caption": "The empire has a heir. And a lie.",
+              "narration": "Down the corridor, Julian Voss recovers in his private suite—the billionaire she stitched back to life. The signature on that file is his father's. Or so he claims.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep4/scene4.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep4/scene4.mp3",
+              "caption": "She finally confronts the man she rescued.",
+              "narration": "Elena storms into his room, slamming the file onto his bed. 'You buried my mother to protect your profits.' Julian's eyes flicker—not with guilt, but recognition.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep4/scene5.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep4/scene5.mp3",
+              "caption": "The signature was never really his.",
+              "narration": "'I didn't sign that,' he whispers. 'But I know who did. And so will you—if you survive the truth.'",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep4/scene6.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep4/scene6.mp3",
+              "caption": "A second name was hidden all along.",
+              "narration": "He turns the file over. Beneath the signature, a second name is hidden—smudged, deliberate, damning. A name Elena knows too well.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep4/scene7.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep4/scene7.mp3",
+              "caption": "Her father signed it too.",
+              "narration": "Her own father's name stares back at her. The man who vanished the year her mother died. The co-conspirator she's been hunting all along.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep4/scene8.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep4/scene8.mp3",
+              "caption": "The only witness is dying in her arms.",
+              "narration": "Then the monitor flatlines. Julian's eyes roll back. Someone has poisoned the man who holds every answer—and Elena's own hands are the last to have touched him.",
+              "durationSec": 12
             }
           ]
         }
