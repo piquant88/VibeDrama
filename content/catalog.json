@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T19:44:52.877Z",
+  "updatedAt": "2026-12-31T17:01:02.096Z",
   "series": [
     {
       "id": "contract-bride",
@@ -10341,6 +10341,69 @@
               "caption": "The only witness is dying in her arms.",
               "narration": "Then the monitor flatlines. Julian's eyes roll back. Someone has poisoned the man who holds every answer—and Elena's own hands are the last to have touched him.",
               "durationSec": 12
+            }
+          ]
+        },
+        {
+          "id": "the-surgeon-s-secret-heir-ep5",
+          "index": 5,
+          "title": "One Heartbeat From the Truth",
+          "scenes": [
+            {
+              "image": "the-surgeon-s-secret-heir/ep5/scene1.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep5/scene1.mp3",
+              "caption": "Her savior's hands. His killer's name.",
+              "narration": "Dr. Elena Voss presses her fingers to his pulse, the same hands that saved him now trembling with the truth. The man she stitched together is Adrian Kane—the one who buried her mother.",
+              "durationSec": 14
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep5/scene2.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep5/scene2.mp3",
+              "caption": "One heartbeat from the truth.",
+              "narration": "On the monitor, his heartbeat spikes—he's waking. Elena's grip tightens, torn between mercy and vengeance.",
+              "durationSec": 7
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep5/scene3.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep5/scene3.mp3",
+              "caption": "'You have her eyes.'",
+              "narration": "Adrian's eyes flutter open and lock onto hers. 'You,' he whispers, 'you have her eyes.' Elena freezes—he knew her mother.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep5/scene4.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep5/scene4.mp3",
+              "caption": "The signature that buried everything.",
+              "narration": "She slams the folder onto his chest—the burial papers bearing his signature. 'You signed this. You killed her.'",
+              "durationSec": 8
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep5/scene5.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep5/scene5.mp3",
+              "caption": "'I signed it to save you.'",
+              "narration": "Adrian's face crumbles. 'I didn't sign it to bury her—I signed it to save you.' Elena's world tilts on its axis.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep5/scene6.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep5/scene6.mp3",
+              "caption": "The real enemy was watching.",
+              "narration": "Behind the glass, a shadowed figure watches—Adrian's brother, Victor, the true architect of her ruin. He presses a phone to his ear.",
+              "durationSec": 10
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep5/scene7.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep5/scene7.mp3",
+              "caption": "Someone wants him dead.",
+              "narration": "'Finish what the surgery started,' Victor murmurs. Elena's pager screams—Adrian's heart is flatlining.",
+              "durationSec": 6
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep5/scene8.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep5/scene8.mp3",
+              "caption": "'The heir is you.'",
+              "narration": "As she fights to revive him, his lips move one last time: 'The heir... is you.' Then the line goes silent.",
+              "durationSec": 9
             }
           ]
         }
