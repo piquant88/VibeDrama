@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T17:01:02.096Z",
+  "updatedAt": "2027-01-01T17:10:20.951Z",
   "series": [
     {
       "id": "contract-bride",
@@ -10404,6 +10404,69 @@
               "caption": "'The heir is you.'",
               "narration": "As she fights to revive him, his lips move one last time: 'The heir... is you.' Then the line goes silent.",
               "durationSec": 9
+            }
+          ]
+        },
+        {
+          "id": "the-surgeon-s-secret-heir-ep6",
+          "index": 6,
+          "title": "The Betrayal Hidden in His Chart",
+          "scenes": [
+            {
+              "image": "the-surgeon-s-secret-heir/ep6/scene1.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep6/scene1.mp3",
+              "caption": "His chart held a secret darker than blood.",
+              "narration": "Dr. Elena Cross grips the medical chart, her hands trembling as the numbers blur into a nightmare she can't unsee. The patient she saved is the monster who destroyed everything.",
+              "durationSec": 13
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep6/scene2.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep6/scene2.mp3",
+              "caption": "One code connected him to her mother's death.",
+              "narration": "Hidden in the fine print is a transfer code—an offshore account funneling millions the night her mother died. The truth has a number, and that number is his.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep6/scene3.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep6/scene3.mp3",
+              "caption": "He smiled, unaware she knew everything.",
+              "narration": "Across the ward, Adrian Vale stirs awake, the scar on his chest still fresh from her stitches. He smiles at her—not knowing she now holds the proof of his crimes.",
+              "durationSec": 13
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep6/scene4.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep6/scene4.mp3",
+              "caption": "Every smile hid a scream.",
+              "narration": "Elena forces a smile back, but inside her blood turns to ice. Every kind word he speaks is a knife twisting in an old wound.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep6/scene5.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep6/scene5.mp3",
+              "caption": "Her father's name... forged beside his.",
+              "narration": "In the records room, she discovers a second signature beside his—her own father's name, forged in ink she'd know anywhere. The betrayal runs deeper than she imagined.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep6/scene6.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep6/scene6.mp3",
+              "caption": "'Stop digging—or join your mother.'",
+              "narration": "Her phone buzzes. A message from an unknown number: 'Stop digging, Dr. Cross, or you'll join your mother.' Someone is watching her every move.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep6/scene7.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep6/scene7.mp3",
+              "caption": "The bed was empty. The window open.",
+              "narration": "She storms back to confront him, chart in hand, ready to unleash years of buried rage. But his bed is empty—sheets still warm, monitor flatlined, window open.",
+              "durationSec": 12
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep6/scene8.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep6/scene8.mp3",
+              "caption": "'Looking for me, Doctor?'",
+              "narration": "Then a voice behind her, low and deadly: 'Looking for me, Doctor?' Adrian stands in the doorway, fully dressed, her father's forged file already in his hand.",
+              "durationSec": 12
             }
           ]
         }
