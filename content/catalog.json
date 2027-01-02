@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T17:10:20.951Z",
+  "updatedAt": "2027-01-02T16:00:58.847Z",
   "series": [
     {
       "id": "contract-bride",
@@ -10467,6 +10467,69 @@
               "caption": "'Looking for me, Doctor?'",
               "narration": "Then a voice behind her, low and deadly: 'Looking for me, Doctor?' Adrian stands in the doorway, fully dressed, her father's forged file already in his hand.",
               "durationSec": 12
+            }
+          ]
+        },
+        {
+          "id": "the-surgeon-s-secret-heir-ep7",
+          "index": 7,
+          "title": "She Operated on the Enemy's Heart",
+          "scenes": [
+            {
+              "image": "the-surgeon-s-secret-heir/ep7/scene1.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep7/scene1.mp3",
+              "caption": "The enemy lies helpless beneath her blade.",
+              "narration": "Dr. Elena Vasquez grips the scalpel, her hands trembling above the man who destroyed everything she loved. Saving him means betraying her mother's grave.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep7/scene2.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep7/scene2.mp3",
+              "caption": "Adrian Kane—the man who ruined her.",
+              "narration": "On the table lies Adrian Kane, billionaire heir, the signature on the papers that buried her family. His chest is open, his heart failing.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep7/scene3.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep7/scene3.mp3",
+              "caption": "Flatline. One second to decide.",
+              "narration": "The monitors scream as his heart stops. One choice—let him die, or honor the oath she swore over bleeding hands.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep7/scene4.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep7/scene4.mp3",
+              "caption": "She saves the man she should let die.",
+              "narration": "Her oath wins. Elena plunges her hands into the wound, massaging life back into the heart of her greatest enemy.",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep7/scene5.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep7/scene5.mp3",
+              "caption": "A scar that reopens old wounds.",
+              "narration": "The heartbeat returns, steady and strong. But as she closes him, her eyes catch the faded scar spelling the name of her dead brother.",
+              "durationSec": 11
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep7/scene6.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep7/scene6.mp3",
+              "caption": "He wakes—and remembers her face.",
+              "narration": "Adrian's eyes flutter open in recovery, locking onto hers. 'You saved me,' he whispers. 'Why?'",
+              "durationSec": 7
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep7/scene7.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep7/scene7.mp3",
+              "caption": "Revenge wears a surgeon's mask.",
+              "narration": "Elena leans close, her voice ice. 'Because I need you alive to confess what you did to my mother.'",
+              "durationSec": 9
+            },
+            {
+              "image": "the-surgeon-s-secret-heir/ep7/scene8.jpg",
+              "audio": "the-surgeon-s-secret-heir/ep7/scene8.mp3",
+              "caption": "The secret that shatters everything.",
+              "narration": "But Adrian's lips curl into a knowing smile. 'Then you should know—your mother isn't the one who's really dead.'",
+              "durationSec": 9
             }
           ]
         }
